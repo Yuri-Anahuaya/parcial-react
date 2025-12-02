@@ -1,0 +1,44 @@
+.padre{
+    margin: 20px;
+    display: grid;
+    grid-template-areas:"titulo titulo titulo"
+                        "menu menu menu"
+                        "uno dos tres"
+                        "pie pie pie";
+}
+.titulo{
+    display: flex;
+    width: auto;
+    height: 50px;
+    background-color: aqua;
+    grid-area: titulo;
+}
+.menu{
+    grid-area: menu;
+    
+
+}
+.uno{
+    grid-area: uno;
+    background-color: cadetblue;
+    border-color: black;
+    margin: 15px;
+}
+.dos{
+    grid-area: dos;
+    background-color: cadetblue;
+    border-color: black;
+    margin: 15px;
+}
+.tres{
+    grid-area: tres;
+    background-color: cadetblue;
+    border-color: black;
+    margin: 15px;
+}
+.pie{
+    grid-area: pie;
+    background-color: cadetblue;
+    border-color: black;
+    margin: 15px;
+}
